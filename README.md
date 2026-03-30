@@ -1,7 +1,7 @@
 # Tic Tac Toe
 
 A clean two-player Tic Tac Toe game built with HTML, CSS, and JavaScript.
-
+**[Live Demo →](https://divyanshxyz.github.io/tic-tac-toe-project/)**
 ![demo screenshot](./images/demo.png)
 
 ## Features
